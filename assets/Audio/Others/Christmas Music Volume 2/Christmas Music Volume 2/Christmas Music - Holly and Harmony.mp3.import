@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b6vnrckwwm3p4"
+path="res://.godot/imported/Christmas Music - Holly and Harmony.mp3-05af5100a260a518e662d65cd09f84cf.mp3str"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Holly and Harmony.mp3"
+dest_files=["res://.godot/imported/Christmas Music - Holly and Harmony.mp3-05af5100a260a518e662d65cd09f84cf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

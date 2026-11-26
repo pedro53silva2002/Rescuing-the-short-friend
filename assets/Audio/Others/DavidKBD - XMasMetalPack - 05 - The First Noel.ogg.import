@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ddex4j4a54okr"
+path="res://.godot/imported/DavidKBD - XMasMetalPack - 05 - The First Noel.ogg-56b1098395b95ea4ce806a45f7029422.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/DavidKBD - XMasMetalPack - 05 - The First Noel.ogg"
+dest_files=["res://.godot/imported/DavidKBD - XMasMetalPack - 05 - The First Noel.ogg-56b1098395b95ea4ce806a45f7029422.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

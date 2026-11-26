@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://rki1dl612kd5"
+path="res://.godot/imported/Christmas Music - Holly and Harmony.wav-3044df4098302239f8a94ca6d6aace6b.sample"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Holly and Harmony.wav"
+dest_files=["res://.godot/imported/Christmas Music - Holly and Harmony.wav-3044df4098302239f8a94ca6d6aace6b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

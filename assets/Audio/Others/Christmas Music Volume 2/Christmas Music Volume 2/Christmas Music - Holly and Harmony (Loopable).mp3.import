@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cch0whyx2g8c1"
+path="res://.godot/imported/Christmas Music - Holly and Harmony (Loopable).mp3-9c1d327d13a5cf8cee6673e248e980c1.mp3str"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Holly and Harmony (Loopable).mp3"
+dest_files=["res://.godot/imported/Christmas Music - Holly and Harmony (Loopable).mp3-9c1d327d13a5cf8cee6673e248e980c1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

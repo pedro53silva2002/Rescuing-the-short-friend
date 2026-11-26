@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://csxh1ge60udcu"
+path="res://.godot/imported/DavidKBD - XMasMetalPack - 06 - O Christmas Tree.ogg-0284d4bcff641d6183747858692935f9.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/DavidKBD - XMasMetalPack - 06 - O Christmas Tree.ogg"
+dest_files=["res://.godot/imported/DavidKBD - XMasMetalPack - 06 - O Christmas Tree.ogg-0284d4bcff641d6183747858692935f9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b7cyhqdlhhncq"
+path="res://.godot/imported/Christmas Music - Santa's Elves are Busy (Loopable).ogg-d3e59fd7a6ea08e0ea79cc119d2b5ab4.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Santa's Elves are Busy (Loopable).ogg"
+dest_files=["res://.godot/imported/Christmas Music - Santa's Elves are Busy (Loopable).ogg-d3e59fd7a6ea08e0ea79cc119d2b5ab4.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

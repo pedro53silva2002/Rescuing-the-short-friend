@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dfnwj8iq3b0vo"
+path="res://.godot/imported/Christmas Music - North Star Waltz.wav-e00f0334033cac7c1fce033c372d759e.sample"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - North Star Waltz.wav"
+dest_files=["res://.godot/imported/Christmas Music - North Star Waltz.wav-e00f0334033cac7c1fce033c372d759e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

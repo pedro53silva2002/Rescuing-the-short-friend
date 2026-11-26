@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cknnnxbwntetp"
+path="res://.godot/imported/Christmas Music - Peppermint Dreams.ogg-3097cd3232a70627d49858e567ad25fa.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Peppermint Dreams.ogg"
+dest_files=["res://.godot/imported/Christmas Music - Peppermint Dreams.ogg-3097cd3232a70627d49858e567ad25fa.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

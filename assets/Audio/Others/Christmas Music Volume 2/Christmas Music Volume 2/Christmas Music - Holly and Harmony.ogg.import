@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ci7rnuvxorrgn"
+path="res://.godot/imported/Christmas Music - Holly and Harmony.ogg-dd9a84273bc8957321b1d3589d922ad5.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Holly and Harmony.ogg"
+dest_files=["res://.godot/imported/Christmas Music - Holly and Harmony.ogg-dd9a84273bc8957321b1d3589d922ad5.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

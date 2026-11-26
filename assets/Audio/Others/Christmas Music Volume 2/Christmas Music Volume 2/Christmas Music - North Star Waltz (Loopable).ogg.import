@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ljgbdglmidxl"
+path="res://.godot/imported/Christmas Music - North Star Waltz (Loopable).ogg-bab3ff8ac8319753bd027c0ac7d7f21b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - North Star Waltz (Loopable).ogg"
+dest_files=["res://.godot/imported/Christmas Music - North Star Waltz (Loopable).ogg-bab3ff8ac8319753bd027c0ac7d7f21b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

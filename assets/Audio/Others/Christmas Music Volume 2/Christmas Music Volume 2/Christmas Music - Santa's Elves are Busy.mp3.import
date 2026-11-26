@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://wlpqso4kc0a8"
+path="res://.godot/imported/Christmas Music - Santa's Elves are Busy.mp3-706f3e850dd84621ac3738fdbe8c9999.mp3str"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Santa's Elves are Busy.mp3"
+dest_files=["res://.godot/imported/Christmas Music - Santa's Elves are Busy.mp3-706f3e850dd84621ac3738fdbe8c9999.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c6ht5lw8j27lo"
+path="res://.godot/imported/Christmas Music - Christmas Is Coming (Loopable).ogg-c9f709d2813411eaefee25c2e5a8e111.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Audio/Others/Christmas Music Volume 2/Christmas Music Volume 2/Christmas Music - Christmas Is Coming (Loopable).ogg"
+dest_files=["res://.godot/imported/Christmas Music - Christmas Is Coming (Loopable).ogg-c9f709d2813411eaefee25c2e5a8e111.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

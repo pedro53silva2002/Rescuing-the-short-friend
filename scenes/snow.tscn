@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://j8x7e46fb2fo"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_g0rt1"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(3, 1, 1)
+emission_shape = 3
+emission_box_extents = Vector3(300, 1, 1)
+gravity = Vector3(-5000, 9000, 0)
+scale_min = 5.0
+scale_max = 10.0
+
+[node name="Snow" type="GPUParticles2D"]
+position = Vector2(2, -4)
+emitting = false
+amount = 50000
+lifetime = 15.0
+process_material = SubResource("ParticleProcessMaterial_g0rt1")
